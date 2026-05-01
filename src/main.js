@@ -8,7 +8,7 @@ scene.background = new THREE.Color(0x000000);
 
 // Camera
 const camera = new THREE.PerspectiveCamera(
-  60,
+  80,
   window.innerWidth / window.innerHeight,
   0.1,
   1000
@@ -21,7 +21,7 @@ renderer.setSize(window.innerWidth, window.innerHeight);
 document.body.appendChild(renderer.domElement);
 
 // Dome
-const geometry = new THREE.SphereGeometry(10, 64, 32);
+const geometry = new THREE.SphereGeometry(200, 128, 64);
 
 // Uniforms
 const uniforms = {
